@@ -1,22 +1,22 @@
-### Hey, I'm synth-dev9 👋
+### Hey, I'm Ivan Novianto 👋
 
-Building useful things, one small pull request at a time — shipping tiny improvements. Based in Makassar.
+Building useful things, one small pull request at a time — shipping tiny improvements. Based in Makassar, Indonesia.
 
 <table>
   <tr>
     <td width="55%" valign="top">
       <ul>
         <li>📝 I keep notes about side projects that solve my own problems</li>
-        <li>💬 Ask me about R</li>
+        <li>💬 Ask me about Swift</li>
         <li>👯 Open to collaborating on open-source projects</li>
         <li>📚 Currently reading whatever the docs link to</li>
         <li>🧪 I prefer boring solutions that work</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/R-22d3ee?style=for-the-badge&logo=r&logoColor=white" alt="R" />
-        <img src="https://img.shields.io/badge/ggplot2-22d3ee?style=for-the-badge&logoColor=white" alt="ggplot2" />
-        <img src="https://img.shields.io/badge/dplyr-22d3ee?style=for-the-badge&logoColor=white" alt="dplyr" />
-        <img src="https://img.shields.io/badge/Shiny-22d3ee?style=for-the-badge&logoColor=white" alt="Shiny" />
+        <img src="https://img.shields.io/badge/Swift-5388da?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/SwiftPM-5388da?style=for-the-badge&logoColor=white" alt="SwiftPM" />
+        <img src="https://img.shields.io/badge/Core%20Data-5388da?style=for-the-badge&logoColor=white" alt="Core Data" />
+        <img src="https://img.shields.io/badge/XCTest-5388da?style=for-the-badge&logoColor=white" alt="XCTest" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ Building useful things, one small pull request at a time — shipping tiny impro
 
 **Currently**
 
-- 🧑‍💻 pairing on a small fix
-- 📚 rereading the parts I skipped
-- 🍜 noodles as a reward
+- 🐛 chasing a bug that only shows up on Fridays
+- 🧱 building the boring foundation first
+- 🛠️ patching the tool I use daily
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/synth-dev9?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/synth-dev9"><img src="https://img.shields.io/badge/GitHub-@synth--dev9-22d3ee?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/synth-dev9"><img src="https://img.shields.io/badge/GitHub-@synth--dev9-5388da?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Take what is useful, ignore the rest.</sub>
+<sub>Thanks for scrolling this far — hope you have a good build today.</sub>
